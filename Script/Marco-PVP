@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://api.racn-loader.ccwu.cc/files/v4/loaders/3f28d806f39622b4abdfea02a3c928b7.lua"))()
+loadstring(game:HttpGet("https://racn.ccwu.cc/files/v4/loaders/3f28d806f39622b4abdfea02a3c928b7.lua"))()
